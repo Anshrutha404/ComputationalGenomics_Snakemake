@@ -23,13 +23,6 @@ The dataset consists of 12 FASTQ files representing two experimental conditions.
 | snf2 | 6 |
 | **Total** | **12** |
 
-### Sample metadata
-The sample metadata contains three columns:
-
-* `sample`: Unique sample identifier.
-* `condition`: Experimental group (WT or snf2).
-* `fastq`: Corresponding compressed FASTQ file.
-
 ### Sample information
 
 | Sample | Condition | FASTQ file |
