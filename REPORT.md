@@ -36,7 +36,21 @@ The dry run identified 29 jobs in total.
 
 ## Analysis And Explanation
 
+*PCA*
 <img width="620" height="359" alt="image" src="https://github.com/user-attachments/assets/734755e7-8dec-43db-81c8-4e87cc0cfed4" />
+
+*Volcano Plot*
+<img width="1012" height="806" alt="image" src="https://github.com/user-attachments/assets/94481c61-efd3-45e9-a1b6-7e710bf8b29d" />
+
+*Deseq*
+| Parameter | YOR290C |
+| --- | --- |
+| baseMean | 126.71 |
+| log2FoldChange | -10.1438 |
+| lfcSE | 0.8399 |
+| stat | -12.0767 |
+| pvalue | 1.40 × 10⁻³³ |
+| padj | 1.53 × 10⁻³¹ |
 
 
 # Snakemake Run (For New Parameters)
