@@ -7,7 +7,7 @@ The snakemake pipeline runs an RNAseq
 
 ## Using SnakeMake, 
 The Workflow consists of :
-•	Fastp - fastp is an used to clean, filter, and check the quality of raw reads(FASTQ).It drops the low quality reads and reads that become too short.
-•	Salmon was used to see how much of each transcript was present in each sample. This is done by creating a salmon index of the transcriptome using a k, then the kmers can be matched to all reads quickly. 
-•	Gene Mapping using tx2gene
-•	MultiQC - MultiQC is a reporting tool that parses results and statistics from the other bioinformatics tool outputs, such as log files and console outputs. It helps to summarise experiments containing multiple samples and multiple analysis steps. It doesn't do the actual analysis it just creates reports which aids analysis.
+-	Fastp - fastp is an used to clean, filter, and check the quality of raw reads(FASTQ).It drops the low quality reads and reads that become too short.
+-	Salmon was used to see how much of each transcript was present in each sample. This is done by creating a salmon index of the transcriptome using a k, then the kmers can be matched to all reads quickly. 
+-	Gene Mapping using tx2gene
+-	MultiQC - MultiQC is a reporting tool that parses results and statistics from the other bioinformatics tool outputs, such as log files and console outputs. It helps to summarise experiments containing multiple samples and multiple analysis steps. It doesn't do the actual analysis it just creates reports which aids analysis.
