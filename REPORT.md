@@ -17,7 +17,7 @@ The Workflow consists of :
 ## Parameters
 The config.yaml has parmaters for fastp parameters determine the minimum "good" Phred quality score, reads with many "bad" quality bases are then dropped.
 The length_required is the length required after reads are trimmed.
-For salmon the kmer = 
+For salmon the kmer = 31.
 
 
 ### The Dry run :
@@ -53,6 +53,8 @@ The dry run identified 29 jobs in total.
 | padj | 1.53 × 10⁻³¹ |
 
 
+
+
 # Snakemake Run (For New Parameters)
 
 ## Parameters
@@ -64,8 +66,18 @@ The dry run identified 29 jobs in total.
 
 ## Analysis And Explanation
 
+### Effect of increasing the minimum read length to 40 bp
+The minimum read length parameter in fastp was increased from 30 bp to 40 bp to investigate its effect on RNA-seq data quality and downstream differential gene expression analysis.
 
+The filtering results showed that approximately 99.5–99.6% of reads were retained across all 12 samples, with no reads discarded due to insufficient length. The mapping percentages remained consistent, ranging from 78.5% to 85.8%, indicating that the stricter minimum read length did not substantially influence alignment efficiency.
 
+The DESeq2 analysis continued to identify SNF2 (YOR290C) as strongly downregulated, with a log2FoldChange of -10.14 and an adjusted p-value of 1.53 × 10⁻³¹. Several additional genes showed significant upregulation and downregulation. The volcano and PCA plots also remained unchanged compared with the original analysis.
+
+Overall, increasing the minimum read length from 30 bp to 40 bp did not produce a noticeable improvement in read quality, mapping efficiency or differential expression results. Therefore, the original minimum read length of 30 bp was considered sufficient for this dataset.
+
+### Effect of increasing the ifc_threshold
+The lfc_threshold test whether |log2 fold change| > this (0.5 = any change)
+It basically gives the statistical validation
 
 
 
