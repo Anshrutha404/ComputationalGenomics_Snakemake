@@ -11,3 +11,46 @@ The Workflow consists of :
 -	Salmon was used to see how much of each transcript was present in each sample. This is done by creating a salmon index of the transcriptome using a k, then the kmers can be matched to all reads quickly. 
 -	Gene Mapping using tx2gene
 -	MultiQC - MultiQC is a reporting tool that parses results and statistics from the other bioinformatics tool outputs, such as log files and console outputs. It helps to summarise experiments containing multiple samples and multiple analysis steps. It doesn't do the actual analysis it just creates reports which aids analysis.
+
+# Snakemake Run (For Default Parameters)
+
+## Parameters
+The config.yaml has parmaters for fastp parameters determine the minimum "good" Phred quality score, reads with many "bad" quality bases are then dropped.
+The length_required is the length required after reads are trimmed.
+For salmon the kmer = 
+
+
+### The Dry run :
+| Rule | Number of jobs |
+| --- | --- |
+| fastp | 12 |
+| salmon_index | 1 |
+| tx2gene | 1 |
+| salmon_quant | 12 |
+| deseq2 | 1 |
+| multiqc | 1 |
+| all | 1 |
+| *Total* | *29* |
+
+The dry run identified 29 jobs in total.
+
+## Analysis And Explanation
+
+<img width="620" height="359" alt="image" src="https://github.com/user-attachments/assets/734755e7-8dec-43db-81c8-4e87cc0cfed4" />
+
+
+
+
+
+
+# Result
+
+## The Main Biological Result (Default Parameters)
+
+## The affect of change in parameters
+For each parameter you changed: what value, what changed in the output (give num-
+bers), and why?
+
+## The conclusion which stayed the same across the run
+Which conclusions stayed the same across your runs, and which depended on the pa-
+rameters?
