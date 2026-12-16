@@ -11,6 +11,7 @@ samples = pd.read_csv(config["samples"], sep="\t").set_index("sample", drop=Fals
 SAMPLES = samples.index.tolist()
 READS = config["reads_dir"].rstrip("/")
 
+
 # =============================================================================
 # TARGET FILES
 # =============================================================================
