@@ -5,4 +5,5 @@
 
 cd dgxa_home/se24ucab012/cgsb_project
 conda activate cgsb
+
 snakemake --cores 8 --use-conda
