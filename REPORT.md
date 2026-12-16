@@ -56,6 +56,11 @@ The dry run identified 29 jobs in total.
 
 
 # Snakemake Run (For New Parameters)
+Changes to sequencing quality parameters, such as minimum read length.
+Changes to differential expression analysis parameters, such as `lfc_threshold`.
+
+These parameters affect different stages of the Snakemake workflow. Importantly, changing `lfc_threshold` does not change the sequencing data or gene expression measurements. It changes the statistical criteria used by DESeq2 to identify differentially expressed genes.
+
 
 ## Parameters
 
