@@ -51,6 +51,9 @@ The dry run identified 29 jobs in total.
 | pvalue | 1.40 × 10⁻³³ |
 | padj | 1.53 × 10⁻³¹ |
 
+The FASTP results indicate that most reads passed the filtering process. The number of reads classified as low quality is relatively small compared with the number of reads passing the filter. Furthermore, very few reads were removed due to excessive ambiguous bases (N). Hence, not too many reads were discarded 
+
+
 
 
 
@@ -90,6 +93,23 @@ It basically gives the statistical validation
 # Result
 
 ## The Main Biological Result (Default Parameters)
+The main objective of this analysis was to investigate the transcriptional consequences of deleting the SNF2 gene in Saccharomyces cerevisiae. 
+One particularly strong result was the differential expression of YOR290C (SNF2).
+
+| DESeq2 parameter | Value |
+| --- | --- |
+| baseMean | 126.71 |
+| log2FoldChange | -10.1438 |
+| lfcSE | 0.8399 |
+| Wald statistic | -12.0767 |
+| p-value | 1.40 × 10⁻³³ |
+| Adjusted p-value | 1.53 × 10⁻³¹ |
+
+The log2 fold change of -10.1438 indicates a substantial reduction in SNF2 expression in the knockout samples compared with WT.
+This is consistent with the expected effect of deleting SNF2 and provides an important confirmation that the two experimental conditions show the expected difference in SNF2 expression.
+
+Also, YOR290C – SNF2 is a gene changed when SNF is knocked out.
+
 
 ## The affect of change in parameters
 For each parameter you changed: what value, what changed in the output (give num-
