@@ -67,7 +67,8 @@ The dry run identified 29 jobs in total.
 ## Analysis And Explanation
 
 ### Effect of increasing the minimum read length to 40 bp
-The minimum read length parameter in fastp was increased from 30 bp to 40 bp to investigate its effect on RNA-seq data quality and downstream differential gene expression analysis.
+
+In the MulitQC file it can be seen that the minimum read length parameter in fastp was increased from 30 bp to 40 bp to investigate its effect on RNA-seq data quality and downstream differential gene expression analysis.
 
 The filtering results showed that approximately 99.5–99.6% of reads were retained across all 12 samples, with no reads discarded due to insufficient length. The mapping percentages remained consistent, ranging from 78.5% to 85.8%, indicating that the stricter minimum read length did not substantially influence alignment efficiency.
 
