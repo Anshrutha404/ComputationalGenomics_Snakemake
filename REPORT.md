@@ -39,6 +39,18 @@ The dry run identified 29 jobs in total.
 <img width="620" height="359" alt="image" src="https://github.com/user-attachments/assets/734755e7-8dec-43db-81c8-4e87cc0cfed4" />
 
 
+# Snakemake Run (For New Parameters)
+
+## Parameters
+
+
+## The Dry run :
+
+
+
+## Analysis And Explanation
+
+
 
 
 
