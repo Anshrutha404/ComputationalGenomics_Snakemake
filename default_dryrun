@@ -1,0 +1,306 @@
+(cgsb) se24ucab012@dgx-login01:~/cgsb_project$ snakemake -n
+Assuming unrestricted shared filesystem usage.
+
+SNAKEMAKE
+=========
+  Date: 2026-12-16 23:55:29
+  Workflow ID: 5cf8d413-5940-4652-b324-5caa2b05c219
+  Platform: Linux-5.15.0-191-generic-x86_64-with-glibc2.35
+  Host: dgx-login01
+  User: se24ucab012
+  Snakemake version: 9.27.2
+  Python version: 3.14.11 | packaged by conda-forge | (main, Dec  9 2026, 01:04:24) [GCC 15.3.0]
+  Command: /dgxa_home/se24ucab012/Computational_Genomics/ENTER/envs/cgsb/bin/snakemake -n
+  Snakefile: /dgxa_home/se24ucab012/cgsb_project/Snakefile
+  Base directory: /dgxa_home/se24ucab012/cgsb_project
+  Run directory: /dgxa_home/se24ucab012/cgsb_project
+  Working directory: /dgxa_home/se24ucab012/cgsb_project
+  Config file(s): ['config.yaml']
+  Config MD5: a957c5b0a22f06f8e27cdaed869e8615
+
+Building DAG of jobs...
+Job stats:
+job             count
+------------  -------
+fastp              12
+salmon_index        1
+tx2gene             1
+salmon_quant       12
+deseq2              1
+multiqc             1
+all                 1
+total              29
+
+
+[Wed Dec 16 23:55:31 2026]
+rule salmon_index:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/ref/Saccharomyces_cerevisiae.R64-1-1.cdna.all.fa.gz
+    output: results/salmon_index
+    log: logs/salmon_index.log
+    jobid: 4
+    reason: Missing output files: results/salmon_index
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_2.fastq.gz
+    output: results/trimmed/snf2_2.fastq.gz, results/trimmed/snf2_2.fastp.json, results/trimmed/snf2_2.fastp.html
+    log: logs/fastp/snf2_2.log
+    jobid: 18
+    reason: Missing output files: results/trimmed/snf2_2.fastq.gz, results/trimmed/snf2_2.fastp.json
+    wildcards: sample=snf2_2
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_7.fastq.gz
+    output: results/trimmed/snf2_7.fastq.gz, results/trimmed/snf2_7.fastp.json, results/trimmed/snf2_7.fastp.html
+    log: logs/fastp/snf2_7.log
+    jobid: 26
+    reason: Missing output files: results/trimmed/snf2_7.fastq.gz, results/trimmed/snf2_7.fastp.json
+    wildcards: sample=snf2_7
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_2.fastq.gz
+    output: results/trimmed/WT_2.fastq.gz, results/trimmed/WT_2.fastp.json, results/trimmed/WT_2.fastp.html
+    log: logs/fastp/WT_2.log
+    jobid: 6
+    reason: Missing output files: results/trimmed/WT_2.fastp.json, results/trimmed/WT_2.fastq.gz
+    wildcards: sample=WT_2
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_1.fastq.gz
+    output: results/trimmed/WT_1.fastq.gz, results/trimmed/WT_1.fastp.json, results/trimmed/WT_1.fastp.html
+    log: logs/fastp/WT_1.log
+    jobid: 3
+    reason: Missing output files: results/trimmed/WT_1.fastq.gz, results/trimmed/WT_1.fastp.json
+    wildcards: sample=WT_1
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_6.fastq.gz
+    output: results/trimmed/WT_6.fastq.gz, results/trimmed/WT_6.fastp.json, results/trimmed/WT_6.fastp.html
+    log: logs/fastp/WT_6.log
+    jobid: 14
+    reason: Missing output files: results/trimmed/WT_6.fastp.json, results/trimmed/WT_6.fastq.gz
+    wildcards: sample=WT_6
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_3.fastq.gz
+    output: results/trimmed/WT_3.fastq.gz, results/trimmed/WT_3.fastp.json, results/trimmed/WT_3.fastp.html
+    log: logs/fastp/WT_3.log
+    jobid: 8
+    reason: Missing output files: results/trimmed/WT_3.fastq.gz, results/trimmed/WT_3.fastp.json
+    wildcards: sample=WT_3
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_3.fastq.gz
+    output: results/trimmed/snf2_3.fastq.gz, results/trimmed/snf2_3.fastp.json, results/trimmed/snf2_3.fastp.html
+    log: logs/fastp/snf2_3.log
+    jobid: 20
+    reason: Missing output files: results/trimmed/snf2_3.fastp.json, results/trimmed/snf2_3.fastq.gz
+    wildcards: sample=snf2_3
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_4.fastq.gz
+    output: results/trimmed/WT_4.fastq.gz, results/trimmed/WT_4.fastp.json, results/trimmed/WT_4.fastp.html
+    log: logs/fastp/WT_4.log
+    jobid: 10
+    reason: Missing output files: results/trimmed/WT_4.fastp.json, results/trimmed/WT_4.fastq.gz
+    wildcards: sample=WT_4
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_4.fastq.gz
+    output: results/trimmed/snf2_4.fastq.gz, results/trimmed/snf2_4.fastp.json, results/trimmed/snf2_4.fastp.html
+    log: logs/fastp/snf2_4.log
+    jobid: 22
+    reason: Missing output files: results/trimmed/snf2_4.fastq.gz, results/trimmed/snf2_4.fastp.json
+    wildcards: sample=snf2_4
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/WT_5.fastq.gz
+    output: results/trimmed/WT_5.fastq.gz, results/trimmed/WT_5.fastp.json, results/trimmed/WT_5.fastp.html
+    log: logs/fastp/WT_5.log
+    jobid: 12
+    reason: Missing output files: results/trimmed/WT_5.fastp.json, results/trimmed/WT_5.fastq.gz
+    wildcards: sample=WT_5
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule tx2gene:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/ref/Saccharomyces_cerevisiae.R64-1-1.cdna.all.fa.gz
+    output: results/tx2gene.tsv
+    jobid: 27
+    reason: Missing output files: results/tx2gene.tsv
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_5.fastq.gz
+    output: results/trimmed/snf2_5.fastq.gz, results/trimmed/snf2_5.fastp.json, results/trimmed/snf2_5.fastp.html
+    log: logs/fastp/snf2_5.log
+    jobid: 24
+    reason: Missing output files: results/trimmed/snf2_5.fastq.gz, results/trimmed/snf2_5.fastp.json
+    wildcards: sample=snf2_5
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule fastp:
+    input: /dgxb_home/mulsf2982/genomics/assignments/transcriptome/rnaseq/snf2_1.fastq.gz
+    output: results/trimmed/snf2_1.fastq.gz, results/trimmed/snf2_1.fastp.json, results/trimmed/snf2_1.fastp.html
+    log: logs/fastp/snf2_1.log
+    jobid: 16
+    reason: Missing output files: results/trimmed/snf2_1.fastq.gz, results/trimmed/snf2_1.fastp.json
+    wildcards: sample=snf2_1
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule salmon_quant:
+    input: results/trimmed/snf2_5.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_5/quant.sf, results/salmon/snf2_5/aux_info/meta_info.json
+    log: logs/salmon/snf2_5.log
+    jobid: 23
+    reason: Missing output files: results/salmon/snf2_5/quant.sf, results/salmon/snf2_5/aux_info/meta_info.json; Input files updated by another job: results/salmon_index, results/trimmed/snf2_5.fastq.gz
+    wildcards: sample=snf2_5
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule salmon_quant:
+    input: results/trimmed/WT_5.fastq.gz, results/salmon_index
+    output: results/salmon/WT_5/quant.sf, results/salmon/WT_5/aux_info/meta_info.json
+    log: logs/salmon/WT_5.log
+    jobid: 11
+    reason: Missing output files: results/salmon/WT_5/quant.sf, results/salmon/WT_5/aux_info/meta_info.json; Input files updated by another job: results/salmon_index, results/trimmed/WT_5.fastq.gz
+    wildcards: sample=WT_5
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule salmon_quant:
+    input: results/trimmed/snf2_7.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_7/quant.sf, results/salmon/snf2_7/aux_info/meta_info.json
+    log: logs/salmon/snf2_7.log
+    jobid: 25
+    reason: Missing output files: results/salmon/snf2_7/aux_info/meta_info.json, results/salmon/snf2_7/quant.sf; Input files updated by another job: results/salmon_index, results/trimmed/snf2_7.fastq.gz
+    wildcards: sample=snf2_7
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule salmon_quant:
+    input: results/trimmed/WT_6.fastq.gz, results/salmon_index
+    output: results/salmon/WT_6/quant.sf, results/salmon/WT_6/aux_info/meta_info.json
+    log: logs/salmon/WT_6.log
+    jobid: 13
+    reason: Missing output files: results/salmon/WT_6/quant.sf, results/salmon/WT_6/aux_info/meta_info.json; Input files updated by another job: results/salmon_index, results/trimmed/WT_6.fastq.gz
+    wildcards: sample=WT_6
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule salmon_quant:
+    input: results/trimmed/WT_1.fastq.gz, results/salmon_index
+    output: results/salmon/WT_1/quant.sf, results/salmon/WT_1/aux_info/meta_info.json
+    log: logs/salmon/WT_1.log
+    jobid: 2
+    reason: Missing output files: results/salmon/WT_1/aux_info/meta_info.json, results/salmon/WT_1/quant.sf; Input files updated by another job: results/salmon_index, results/trimmed/WT_1.fastq.gz
+    wildcards: sample=WT_1
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule salmon_quant:
+    input: results/trimmed/snf2_2.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_2/quant.sf, results/salmon/snf2_2/aux_info/meta_info.json
+    log: logs/salmon/snf2_2.log
+    jobid: 17
+    reason: Missing output files: results/salmon/snf2_2/aux_info/meta_info.json, results/salmon/snf2_2/quant.sf; Input files updated by another job: results/salmon_index, results/trimmed/snf2_2.fastq.gz
+    wildcards: sample=snf2_2
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule salmon_quant:
+    input: results/trimmed/WT_2.fastq.gz, results/salmon_index
+    output: results/salmon/WT_2/quant.sf, results/salmon/WT_2/aux_info/meta_info.json
+    log: logs/salmon/WT_2.log
+    jobid: 5
+    reason: Missing output files: results/salmon/WT_2/quant.sf, results/salmon/WT_2/aux_info/meta_info.json; Input files updated by another job: results/salmon_index, results/trimmed/WT_2.fastq.gz
+    wildcards: sample=WT_2
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule salmon_quant:
+    input: results/trimmed/snf2_1.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_1/quant.sf, results/salmon/snf2_1/aux_info/meta_info.json
+    log: logs/salmon/snf2_1.log
+    jobid: 15
+    reason: Missing output files: results/salmon/snf2_1/quant.sf, results/salmon/snf2_1/aux_info/meta_info.json; Input files updated by another job: results/trimmed/snf2_1.fastq.gz, results/salmon_index
+    wildcards: sample=snf2_1
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule salmon_quant:
+    input: results/trimmed/snf2_3.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_3/quant.sf, results/salmon/snf2_3/aux_info/meta_info.json
+    log: logs/salmon/snf2_3.log
+    jobid: 19
+    reason: Missing output files: results/salmon/snf2_3/quant.sf, results/salmon/snf2_3/aux_info/meta_info.json; Input files updated by another job: results/salmon_index, results/trimmed/snf2_3.fastq.gz
+    wildcards: sample=snf2_3
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule salmon_quant:
+    input: results/trimmed/WT_3.fastq.gz, results/salmon_index
+    output: results/salmon/WT_3/quant.sf, results/salmon/WT_3/aux_info/meta_info.json
+    log: logs/salmon/WT_3.log
+    jobid: 7
+    reason: Missing output files: results/salmon/WT_3/aux_info/meta_info.json, results/salmon/WT_3/quant.sf; Input files updated by another job: results/trimmed/WT_3.fastq.gz, results/salmon_index
+    wildcards: sample=WT_3
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule salmon_quant:
+    input: results/trimmed/snf2_4.fastq.gz, results/salmon_index
+    output: results/salmon/snf2_4/quant.sf, results/salmon/snf2_4/aux_info/meta_info.json
+    log: logs/salmon/snf2_4.log
+    jobid: 21
+    reason: Missing output files: results/salmon/snf2_4/aux_info/meta_info.json, results/salmon/snf2_4/quant.sf; Input files updated by another job: results/trimmed/snf2_4.fastq.gz, results/salmon_index
+    wildcards: sample=snf2_4
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule salmon_quant:
+    input: results/trimmed/WT_4.fastq.gz, results/salmon_index
+    output: results/salmon/WT_4/quant.sf, results/salmon/WT_4/aux_info/meta_info.json
+    log: logs/salmon/WT_4.log
+    jobid: 9
+    reason: Missing output files: results/salmon/WT_4/quant.sf, results/salmon/WT_4/aux_info/meta_info.json; Input files updated by another job: results/salmon_index, results/trimmed/WT_4.fastq.gz
+    wildcards: sample=WT_4
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule multiqc:
+    input: results/trimmed/WT_1.fastp.json, results/trimmed/WT_2.fastp.json, results/trimmed/WT_3.fastp.json, results/trimmed/WT_4.fastp.json, results/trimmed/WT_5.fastp.json, results/trimmed/WT_6.fastp.json, results/trimmed/snf2_1.fastp.json, results/trimmed/snf2_2.fastp.json, results/trimmed/snf2_3.fastp.json, results/trimmed/snf2_4.fastp.json, results/trimmed/snf2_5.fastp.json, results/trimmed/snf2_7.fastp.json, results/salmon/WT_1/aux_info/meta_info.json, results/salmon/WT_2/aux_info/meta_info.json, results/salmon/WT_3/aux_info/meta_info.json, results/salmon/WT_4/aux_info/meta_info.json, results/salmon/WT_5/aux_info/meta_info.json, results/salmon/WT_6/aux_info/meta_info.json, results/salmon/snf2_1/aux_info/meta_info.json, results/salmon/snf2_2/aux_info/meta_info.json, results/salmon/snf2_3/aux_info/meta_info.json, results/salmon/snf2_4/aux_info/meta_info.json, results/salmon/snf2_5/aux_info/meta_info.json, results/salmon/snf2_7/aux_info/meta_info.json
+    output: results/multiqc/multiqc_report.html
+    log: logs/multiqc.log
+    jobid: 28
+    reason: Missing output files: results/multiqc/multiqc_report.html; Input files updated by another job: results/salmon/snf2_2/aux_info/meta_info.json, results/salmon/WT_2/aux_info/meta_info.json, results/trimmed/WT_1.fastp.json, results/salmon/WT_1/aux_info/meta_info.json, results/trimmed/WT_6.fastp.json, results/salmon/snf2_7/aux_info/meta_info.json, results/trimmed/WT_4.fastp.json, results/trimmed/WT_2.fastp.json, results/trimmed/WT_3.fastp.json, results/trimmed/snf2_1.fastp.json, results/salmon/WT_4/aux_info/meta_info.json, results/salmon/WT_3/aux_info/meta_info.json, results/salmon/WT_6/aux_info/meta_info.json, results/salmon/snf2_4/aux_info/meta_info.json, results/trimmed/WT_5.fastp.json, results/trimmed/snf2_3.fastp.json, results/trimmed/snf2_7.fastp.json, results/salmon/snf2_3/aux_info/meta_info.json, results/salmon/snf2_1/aux_info/meta_info.json, results/trimmed/snf2_2.fastp.json, results/trimmed/snf2_5.fastp.json, results/trimmed/snf2_4.fastp.json, results/salmon/WT_5/aux_info/meta_info.json, results/salmon/snf2_5/aux_info/meta_info.json
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule deseq2:
+    input: results/salmon/WT_1/quant.sf, results/salmon/WT_2/quant.sf, results/salmon/WT_3/quant.sf, results/salmon/WT_4/quant.sf, results/salmon/WT_5/quant.sf, results/salmon/WT_6/quant.sf, results/salmon/snf2_1/quant.sf, results/salmon/snf2_2/quant.sf, results/salmon/snf2_3/quant.sf, results/salmon/snf2_4/quant.sf, results/salmon/snf2_5/quant.sf, results/salmon/snf2_7/quant.sf, results/tx2gene.tsv, /dgxb_home/mulsf2982/genomics/assignments/transcriptome/samples.tsv
+    output: results/deseq2/de_results.tsv, results/deseq2/volcano.pdf, results/deseq2/pca.pdf
+    log: logs/deseq2.log
+    jobid: 1
+    reason: Missing output files: results/deseq2/pca.pdf, results/deseq2/volcano.pdf, results/deseq2/de_results.tsv; Input files updated by another job: results/salmon/snf2_7/quant.sf, results/salmon/snf2_5/quant.sf, results/salmon/snf2_1/quant.sf, results/salmon/snf2_4/quant.sf, results/salmon/WT_3/quant.sf, results/salmon/snf2_3/quant.sf, results/tx2gene.tsv, results/salmon/snf2_2/quant.sf, results/salmon/WT_2/quant.sf, results/salmon/WT_5/quant.sf, results/salmon/WT_6/quant.sf, results/salmon/WT_1/quant.sf, results/salmon/WT_4/quant.sf
+    resources: tmpdir=/tmp
+[Wed Dec 16 23:55:31 2026]
+rule all:
+    input: results/deseq2/de_results.tsv, results/deseq2/volcano.pdf, results/deseq2/pca.pdf, results/multiqc/multiqc_report.html
+    jobid: 0
+    reason: Input files updated by another job: results/deseq2/pca.pdf, results/deseq2/volcano.pdf, results/multiqc/multiqc_report.html, results/deseq2/de_results.tsv
+    resources: tmpdir=/tmp
+Job stats:
+job             count
+------------  -------
+fastp              12
+salmon_index        1
+tx2gene             1
+salmon_quant       12
+deseq2              1
+multiqc             1
+all                 1
+total              29
+
+Reasons:
+    (check individual jobs above for details)
+    input files updated by another job:
+        all, deseq2, multiqc, salmon_quant
+    output files have to be generated:
+        deseq2, fastp, multiqc, salmon_index, salmon_quant, tx2gene
+This was a dry-run (flag -n). The order of jobs does not reflect the order of execution.
