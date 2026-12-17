@@ -53,11 +53,15 @@ The dry run identified 29 jobs in total. This confirmed that the workflow contai
 
 ### 3.1 Principal Component Analysis (PCA)
 
+<img width="620" height="359" alt="image" src="https://github.com/user-attachments/assets/5ae5cdb9-13bf-402c-9c8c-e1ef2786cbba" />
+
 The PCA plot was used to visualise similarities and differences between the gene expression profiles of the WT and Δsnf2 samples.
 The 72% variance between sample groups indicates that the WT and Δsnf2 samples have different overall gene expression profiles.
 And there is a much smaller variation in between the respective sample groups.
 
 ### 3.2 Volcano plot
+
+<img width="620" height="359" alt="image" src="https://github.com/user-attachments/assets/2f15b7d7-bcf3-4f48-a375-19631a8e3666" />
 
 The volcano plot was used to visualise differential gene expression between WT and Δsnf2 samples.
 The x-axis represents the log2 fold change, while the y-axis represents the negative logarithm of the p-value.
