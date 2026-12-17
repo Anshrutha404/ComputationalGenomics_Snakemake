@@ -1,0 +1,13 @@
+* Raw reads (FASTQ files), reference databases/indices (`salmon_index/`), and large or bulky trimmed/quantified intermediates.
+* Snakemake's `.snakemake/` metadata/cache directory and local Conda/Mamba environment directories.
+* OS/editor clutter (`.DS_Store`, `*~`, `*.swp`).
+
+# Snakemake & Conda caches
+.snakemake/
+.conda/
+
+# Raw sequencing reads & reference files (stored on cluster)
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
