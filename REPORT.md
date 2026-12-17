@@ -124,6 +124,8 @@ The minimum read length was increased from 30 bp to 40 bp to investigate whether
 
 The MultiQC report showed the following results:
 
+<img width="940" height="307" alt="image" src="https://github.com/user-attachments/assets/1f8e9e2a-4da2-48e2-bfb2-812e6400f056" />
+
 | Quality metric | Observed range |
 | :--- | :--- |
 | Percentage aligned | 78.5–85.8% |
@@ -159,6 +161,9 @@ Importantly, when `lfc_threshold` is passed to the DESeq2 `results()` function a
 
 With the default threshold of zero, the analysis tests whether gene expression differs from zero log2 fold change.
 With a threshold of 0.5, the analysis tests whether the absolute log2 fold change exceeds 0.5.
+
+
+<img width="620" height="359" alt="image" src="https://github.com/user-attachments/assets/7e2003d9-5668-467c-82bb-b44aa8821d25" />
 
 This means that genes must demonstrate evidence of an expression difference greater than the specified threshold to be considered statistically significant.
 The volcano plot changed slightly following this modification. This is expected because the statistical testing criteria changed, potentially altering the p-values and adjusted p-values of some genes.
